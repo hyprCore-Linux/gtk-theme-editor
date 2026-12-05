@@ -23,8 +23,8 @@ use gtk_theme::{
 };
 
 const APP_ID: &str = "org.hyprcore.GtkThemeEditor";
-const EDITOR_WIDTH: i32 = 960;
-const EDITOR_HEIGHT: i32 = 720;
+const EDITOR_WIDTH: i32 = 1028;
+const EDITOR_HEIGHT: i32 = 768;
 const SUITE_AUTHOR: &str = "Created by Kevin Hinds";
 
 /// ANSI slot roles for the 16-color palette (matches terminal color numbering).
